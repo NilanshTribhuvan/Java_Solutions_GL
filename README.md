@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0216-combination-sum-iii) |
 | [0219-contains-duplicate-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0219-contains-duplicate-ii) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0189-rotate-array) |
 | [1248-count-number-of-nice-subarrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1927-sum-game) |
@@ -494,6 +496,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0295-find-median-from-data-stream) |
