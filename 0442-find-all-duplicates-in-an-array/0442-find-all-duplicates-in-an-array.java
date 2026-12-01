@@ -1,11 +1,13 @@
 class Solution {
     public List<Integer> findDuplicates(int[] nums) {
         List<Integer> res=new ArrayList<>();
-        HashSet<Integer> map=new HashSet<>();
-
+        HashMap<Integer,Integer> map=new HashMap<>();
         for(int num:nums){
-            if(!map.add(num)){
-            res.add(num);
+            map.put(num,map.getOrDefault(num,0)+1);
+        }
+        for(Map.Entry<Integer,Integer> entry:map.entrySet()){
+            if(entry.getValue()==2){
+                res.add(entry.getKey());
             }
         }
         return res;
