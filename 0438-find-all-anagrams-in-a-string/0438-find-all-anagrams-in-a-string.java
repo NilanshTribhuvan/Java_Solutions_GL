@@ -6,6 +6,10 @@ class Solution {
         int k=p.length();
         int n=s.length();
 
+        if(k>n){
+            return res;
+        }
+
         for(int i=0;i<k;i++){
             char ch=p.charAt(i);
             map.put(ch,map.getOrDefault(ch,0)+1);
