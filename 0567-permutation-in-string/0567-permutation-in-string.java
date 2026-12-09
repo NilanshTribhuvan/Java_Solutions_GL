@@ -5,6 +5,10 @@ class Solution {
 
         int n=s1.length();
 
+        if(n>s2.length()){
+            return false;
+        }
+
         for(int i=0;i<n;i++){
             char ch=s1.charAt(i);
             s1map.put(ch,s1map.getOrDefault(ch,0)+1);
