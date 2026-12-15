@@ -1,27 +1,25 @@
 class Solution {
-    int f(int[]nums,int low,int high,int target){
-        if(low>high){
-            return -1;
-        }
-        int mid=(low+high)/2;
-        if(nums[mid]==target) return mid;
-        if(nums[low]<=nums[mid]){
-        if(target >=nums[low] && target<=nums[mid]){
-            return f(nums,low,mid-1,target);
-        }else{
-            return f(nums,mid+1,high,target);
-        }
-    }
-    else{
-        if(target>=nums[mid] && target<=nums[high]){
-            return f(nums,mid+1,high,target);
-        }else{
-            return f(nums,low,mid-1,target);
-        }
-    }
-    }
     public int search(int[] nums, int target) {
-        
-        return f(nums,0,nums.length-1,target);
+        int low=0;
+        int high=nums.length-1;
+        while(low<=high){
+            int mid=low+(high-low)/2;
+            if(nums[mid]==target) return mid;
+            if(nums[low]<=nums[mid]){
+                if(target>=nums[low] && target<=nums[mid]){
+                    high=mid-1;
+                }else{
+                    low=mid+1;
+                }
+            }else{
+                if(target>nums[mid] && target<=nums[high]){
+                    low=mid+1;
+                }else{
+                    high=mid-1;
+                }
+            }
+        }
+        return -1;
+       
     }
 }
