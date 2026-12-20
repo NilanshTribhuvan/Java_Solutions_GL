@@ -10,7 +10,7 @@ class Solution {
 
         int l=0;
         int r=m;
-        
+
         while(l<=r){
             int Px=l+(r-l)/2;
             int Py=(m+n+1)/2-Px;
@@ -20,14 +20,12 @@ class Solution {
             int x3=(Px==m)?Integer.MAX_VALUE:nums1[Px];
             int x4=(Py==n)?Integer.MAX_VALUE:nums2[Py];
 
-            
-
             if(x1<=x4 && x2<=x3){
                 if((m+n)%2==1){
                     return Math.max(x1,x2);
                 }
                 return (Math.max(x1,x2)+Math.min(x3,x4))/2.0;
-
+                
             }
             if(x1>x4){
                 r=Px-1;
@@ -35,7 +33,6 @@ class Solution {
                 l=Px+1;
             }
         }
-
-        return -1;
+        return 0;
     }
 }
