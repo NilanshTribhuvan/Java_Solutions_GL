@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0283-move-zeroes) |
 | [0324-wiggle-sort-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0347-top-k-frequent-elements) |
@@ -289,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0493-reverse-pairs](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0493-reverse-pairs) |
@@ -366,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1248-count-number-of-nice-subarrays) |
 | [1922-count-good-numbers](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/1927-sum-game) |
@@ -411,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [0295-find-median-from-data-stream](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0295-find-median-from-data-stream) |
 | [0324-wiggle-sort-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0347-top-k-frequent-elements) |
@@ -587,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0137-single-number-ii) |
 | [0222-count-complete-tree-nodes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
 | ------- |
