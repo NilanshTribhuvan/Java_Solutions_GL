@@ -5,9 +5,9 @@ class Solution {
         for(int i=0;i<piles.length;i++){
             high=Math.max(high,piles[i]);
         }
+
         while(low<=high){
             int mid=low+(high-low)/2;
-
             if(numberofbananas(piles,mid)<=h){
                 high=mid-1;
             }else{
@@ -18,8 +18,8 @@ class Solution {
     }
     public int numberofbananas(int[] piles,int mid){
         int hours=0;
-        for(int pile:piles){
-            hours+=Math.ceil((double)pile/mid);
+        for(int i=0;i<piles.length;i++){
+            hours+=Math.ceil((double)piles[i]/mid);
         }
         return hours;
     }
