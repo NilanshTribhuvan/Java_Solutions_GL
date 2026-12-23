@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 | [0324-wiggle-sort-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0324-wiggle-sort-ii) |
 | [0347-top-k-frequent-elements](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0349-intersection-of-two-arrays) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0493-reverse-pairs](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0493-reverse-pairs) |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -593,6 +596,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0222-count-complete-tree-nodes) |
 | [0260-single-number-iii](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -743,8 +747,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0239-sliding-window-maximum) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/NilanshTribhuvan/Java_Solutions_GL/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
