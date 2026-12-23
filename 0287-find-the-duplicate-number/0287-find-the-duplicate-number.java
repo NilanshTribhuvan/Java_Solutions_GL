@@ -3,7 +3,8 @@ class Solution {
         int n=nums.length;
         int low=1;
         int high=n-1;
-        while(low<high){
+        int duplicate=-1;
+        while(low<=high){
             int mid=low+(high-low)/2;
             int count=0;
             for(int num:nums){
@@ -12,11 +13,12 @@ class Solution {
                 }
             }
             if(count>mid){
-                high=mid;
+                duplicate=mid;
+                high=mid-1;
             }else{
                 low=mid+1;
             }
         }
-        return low;
+        return duplicate;
     }
 }
