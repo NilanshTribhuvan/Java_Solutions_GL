@@ -1,5 +1,6 @@
 class Solution {
     public int findDuplicate(int[] nums) {
+        int n=nums.length;
         int slow=nums[0];
         int fast=nums[0];
 
